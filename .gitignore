@@ -1,0 +1,14 @@
+camera_diff
+running_avg
+
+# Archivos compilados
+*.o
+*.out
+*.exe
+
+# MacOS
+.DS_Store
+
+# Capturas
+*.png
+*.jpg
